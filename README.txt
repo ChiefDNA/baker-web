@@ -1,15 +1,12 @@
-BAKER JUMBAZ — FIRST WEBSITE PROTOTYPE
-
-Open index.html in a modern browser to preview. No build step is required.
-
-Prototype direction:
-- Personal brand / professional profile website, based on the supplied Baker Jumbaz logo and BAKER PROFILE 1 source document.
-- Dark navy and electric-blue visual palette derived from the supplied brand artwork.
-- Responsive sections: profile, capabilities, selected campaigns, experience and contact.
-- Simple mobile navigation and click-to-call contact.
-
-Source fidelity notes:
-- Profile, campaign names, experience, location and phone are drawn from the uploaded profile.
-- The supplied profile uses both “Frank Baker Jumba” and “Baker Jumbaz” branding. This prototype follows the logo's public-facing brand name “Baker Jumbaz”; confirm preferred exact personal-name spelling before launch.
-- The source contains a contradictory experience summary (7+ years in the profile introduction versus 10+ years in the snapshot). The prototype avoids asserting the disputed total.
-- This is a static front-end prototype, not a deployed or CMS-connected website. Replace the temporary logo presentation with a cleaned transparent logo and add approved portrait, email/social links and final copy before launch.
+BAKER JUMBAZ — PROTOTYPE 3
+Open index.html in a browser.
+Changes applied from directions-for-changes.txt:
+- Partners/donors image gallery with image alt text and visible name labels.
+- X, LinkedIn, Instagram and Facebook social icons/links.
+- About page vision, mission and founder cards using supplied transparent cutouts.
+- About page portrait uses supplied spinning-background cutout with dotted rotating concentric rings.
+- Supplied Base.jpg used behind the About page portrait and as a fixed background for What Guides Us.
+- Home page service cards have transparent cutout illustrations in their top-right corners.
+- Scroll reveal entrance animation and staggered card appearances.
+- Responsive mobile menu and responsive layouts.
+Note: The X timeline depends on X's embed script and browser availability. Facebook/LinkedIn links are starter links and should be checked/updated to the client's preferred official profiles before launch.
