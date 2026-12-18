@@ -1,30 +1,12 @@
-BAKER JUMBAZ WEBSITE — PROTOTYPE 2
-=================================
-
-Preview:
-1. Extract this ZIP.
-2. Open index.html in a modern browser.
-3. Use the navigation to visit About Us, What We Do, Blog and Contact.
-
-Design:
-- Teal and deep navy palette, rounded hero section, colourful feature cards and responsive layout inspired by the supplied Reach A Hand Uganda mobile screenshot.
-- Baker Jumbaz logo is positioned at the top-left.
-- Responsive hamburger menu is positioned at the top-right on mobile.
-- The supplied portfolio artwork is used in the homepage hero; the supplied founder portrait is used in the founder section.
-
-Social feed:
-- Homepage includes an X embedded timeline for @bakerjumba1.
-- X controls whether the timeline loads and may require the visitor's browser to allow X scripts.
-- The profile link remains available if the embedded feed is unavailable.
-
-Contact:
-- Contact form currently prepares an email using the visitor's email application. It is not yet server-backed.
-
-Blog:
-- Blog page is a ready-made placeholder. Send the articles, images, dates and categories to add them.
-
-Prototype limitations / next steps:
-- This is a static HTML/CSS/JavaScript prototype.
-- No admin dashboard, database, automatic blog publishing or server-side form handling yet.
-- Before public launch, test on real devices, add final approved copy and configure hosting/domain, HTTPS, privacy notice and any analytics.
-- Automatic X updates depend on X embed/API availability and platform restrictions.
+BAKER JUMBAZ — PROTOTYPE 3
+Open index.html in a browser.
+Changes applied from directions-for-changes.txt:
+- Partners/donors image gallery with image alt text and visible name labels.
+- X, LinkedIn, Instagram and Facebook social icons/links.
+- About page vision, mission and founder cards using supplied transparent cutouts.
+- About page portrait uses supplied spinning-background cutout with dotted rotating concentric rings.
+- Supplied Base.jpg used behind the About page portrait and as a fixed background for What Guides Us.
+- Home page service cards have transparent cutout illustrations in their top-right corners.
+- Scroll reveal entrance animation and staggered card appearances.
+- Responsive mobile menu and responsive layouts.
+Note: The X timeline depends on X's embed script and browser availability. Facebook/LinkedIn links are starter links and should be checked/updated to the client's preferred official profiles before launch.
